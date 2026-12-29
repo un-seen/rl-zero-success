@@ -19,8 +19,7 @@ The code uses [MLX](https://github.com/ml-explore/mlx) and has been run only on 
 git clone https://github.com/un-seen/rl-zero-success && cd rl-zero-success
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt huggingface_hub
-hf download un-seen/rl-zero-success --repo-type dataset --local-dir . \
-  --include "weights/*" "runs/*" "runs2/*"
+hf download un-seen/rl-zero-success --repo-type dataset --local-dir . --exclude README.md
 ```
 
 ## Check the figures

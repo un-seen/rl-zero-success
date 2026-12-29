@@ -4,3 +4,5 @@ runs2/
 __pycache__/
 .venv/
 .cache/
+summary.csv
+.gitattributes
