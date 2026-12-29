@@ -1,6 +1,6 @@
 # rl-zero-success
 
-Can reinforcement learning (RL) teach a model something it never gets right? This is the code behind [the hedwigai post](https://www.hedwigai.com/blog/can-rl-teach-new-skills). The model weights and the result of every run are [on Hugging Face](https://huggingface.co/datasets/hedwigai/rl-zero-success).
+Can reinforcement learning (RL) teach a model something it never gets right? This is the code behind [the hedwigai post](https://www.hedwigai.com/blog/can-rl-teach-new-skills). The model weights and the result of every run are [on Hugging Face](https://huggingface.co/datasets/un-seen/rl-zero-success).
 
 The task is to reverse six digits, then add 3 to each. Each prompt has one right answer, so a model's true chance of success can be calculated instead of estimated. Pass/fail RL rewards only a fully correct answer.
 
@@ -19,7 +19,7 @@ The code uses [MLX](https://github.com/ml-explore/mlx) and has been run only on 
 git clone https://github.com/un-seen/rl-zero-success && cd rl-zero-success
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt huggingface_hub
-hf download hedwigai/rl-zero-success --repo-type dataset --local-dir . \
+hf download un-seen/rl-zero-success --repo-type dataset --local-dir . \
   --include "weights/*" "runs/*" "runs2/*"
 ```
 
