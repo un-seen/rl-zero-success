@@ -1,0 +1,6 @@
+weights/
+runs/
+runs2/
+__pycache__/
+.venv/
+.cache/
