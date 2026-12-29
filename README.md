@@ -59,7 +59,7 @@ To repeat a whole experiment, move `runs2` aside and run `python run2.py 0` and 
 | `results1.json`, `results2.json` | Summaries that `analyze.py` writes |
 | `pilot.py`, `pilot2.py`, `chk.py` | The pilot on base model 900, left out of every result, and a check of the test prompts |
 
-The code is as we ran it, with three changes: weights load from safetensors files instead of pickles, a pause for our busy computer is gone, and `reproduce.py` is new.
+The task, training and analysis are as we ran them. For release, we changed how the weights load and save (safetensors, which is safe to open, instead of pickles). We also removed a pause for our busy computer and added `reproduce.py`.
 
 ## Limits
 
